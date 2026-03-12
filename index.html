@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ismahane - Developer Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons (Phosphor Icons - similar to Feather used in React) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Ismahane<span>.</span></a>
+
+            <div class="nav-links" id="navMenu">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+
+                <div class="nav-theme-toggle">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                        <i class="ph ph-moon theme-icon" id="themeIcon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileToggle" aria-label="Toggle navigation">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero reveal">
+            <div class="hero-container stagger">
+                <h1 class="hero-title reveal">
+                    Hi, I'm <span class="gradient-text">Ismahane</span>
+                </h1>
+                <h2 class="hero-subtitle reveal">Full-Stack Developer & AI Enthusiast</h2>
+                <p class="hero-description reveal">
+                    I'm a Computer Science student from Algeria passionate about building intelligent, modern
+                    applications and turning complex problems into elegant digital products.
+                </p>
+                <div class="hero-cta reveal">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects <i class="ph ph-arrow-right btn-icon"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me <i class="ph ph-envelope-simple btn-icon"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-background">
+                <div class="glow glow-1"></div>
+                <div class="glow glow-2"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section reveal">
+            <div class="container">
+                <h2 class="section-title reveal delay-100">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text reveal">
+                        <p>Hello! I'm Ismahane, a Computer Science student based in Algeria with a profound passion for
+                            technology. My journey in tech started with a curiosity about how things work under the
+                            hood, leading me to explore various facets of software development.</p>
+                        <p>I am currently deeply immersed in the world of Artificial Intelligence, striving to
+                            understand and create intelligent systems that solve real-world problems. I combine this
+                            analytical mindset with skills in full-stack web and mobile development, enabling me to not
+                            just train models, but also deliver them in intuitive, beautifully designed applications.
+                        </p>
+                        <p>When I'm not coding, you can find me exploring the latest UI/UX trends, continually refining
+                            my design aesthetics to ensure that the applications I build are both robust and visually
+                            engaging.</p>
+                    </div>
+                    <div class="about-cards stagger">
+                        <div class="about-card reveal">
+                            <i class="ph ph-cpu about-icon"></i>
+                            <h3>Artificial Intelligence</h3>
+                            <p>Exploring machine learning, predictive modeling, and intelligent agents.</p>
+                        </div>
+                        <div class="about-card reveal">
+                            <i class="ph ph-code about-icon"></i>
+                            <h3>Full-Stack Dev</h3>
+                            <p>Building responsive, performant web applications from front to back.</p>
+                        </div>
+                        <div class="about-card reveal">
+                            <i class="ph ph-layout about-icon"></i>
+                            <h3>UI/UX Design</h3>
+                            <p>Crafting intuitive and accessible user interfaces with modern aesthetics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section reveal">
+            <div class="container">
+                <h2 class="section-title reveal delay-100">My Skills</h2>
+                <div class="skills-grid stagger">
+
+                    <div class="skill-category reveal">
+                        <h3 class="category-title">Frontend</h3>
+                        <div class="skill-items">
+                            <div class="skill-item"><span class="skill-icon"><i
+                                        class="ph-fill ph-file-html"></i></span><span class="skill-name">HTML</span>
+                            </div>
+                            <div class="skill-item"><span class="skill-icon"><i
+                                        class="ph-fill ph-file-css"></i></span><span class="skill-name">CSS</span></div>
+                            <div class="skill-item"><span class="skill-icon"><i
+                                        class="ph-fill ph-file-js"></i></span><span class="skill-name">JavaScript</span>
+                            </div>
+                            <div class="skill-item"><span class="skill-icon"><i class="ph-fill ph-atom"></i></span><span
+                                    class="skill-name">React</span></div>
+                            <div class="skill-item"><span class="skill-icon"><i
+                                        class="ph-fill ph-layout"></i></span><span class="skill-name">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category reveal">
+                        <h3 class="category-title">Backend</h3>
+                        <div class="skill-items">
+                            <div class="skill-item"><span class="skill-icon"><i class="ph-fill ph-node"></i></span><span
+                                    class="skill-name">Node.js</span></div>
+                            <div class="skill-item"><span class="skill-icon"><i
+                                        class="ph-fill ph-file-py"></i></span><span class="skill-name">Python</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category reveal">
+                        <h3 class="category-title">Database</h3>
+                        <div class="skill-items">
+                            <div class="skill-item"><span class="skill-icon"><i
+                                        class="ph-fill ph-database"></i></span><span class="skill-name">MySQL</span>
+                            </div>
+                            <div class="skill-item"><span class="skill-icon"><i class="ph-fill ph-fire"></i></span><span
+                                    class="skill-name">Firebase</span></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category reveal">
+                        <h3 class="category-title">Mobile</h3>
+                        <div class="skill-items">
+                            <div class="skill-item"><span class="skill-icon"><i
+                                        class="ph-fill ph-device-mobile"></i></span><span
+                                    class="skill-name">Flutter</span></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section reveal">
+            <div class="container">
+                <h2 class="section-title reveal delay-100">Featured Projects</h2>
+
+                <div class="projects-grid stagger" id="projectsGrid">
+                    <!-- Project Cards generated dynamically by JS -->
+                </div>
+
+                <!-- Project Modal -->
+                <div class="modal-overlay" id="projectModal" style="display: none;">
+                    <div class="modal-content" id="modalContent">
+                        <button class="modal-close" id="closeModalBtn" aria-label="Close modal">
+                            <i class="ph ph-x"></i>
+                        </button>
+
+                        <div class="modal-header">
+                            <img src="" alt="" class="modal-image" id="modalImage" />
+                        </div>
+
+                        <div class="modal-body">
+                            <h2 id="modalTitle">Project Title</h2>
+                            <p class="modal-description" id="modalDescription">Description</p>
+
+                            <div class="modal-metrics">
+                                <div class="metric">
+                                    <span class="metric-label">Time Spent</span>
+                                    <span class="metric-value" id="modalTime"></span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Focus</span>
+                                    <span class="metric-value" id="modalFocus"></span>
+                                </div>
+                            </div>
+
+                            <div class="modal-section">
+                                <h3>Technologies Used</h3>
+                                <div class="project-tech" id="modalTech">
+                                    <!-- Tech tags injected here -->
+                                </div>
+                            </div>
+
+                            <div class="modal-section">
+                                <h3>Lessons Learned</h3>
+                                <p id="modalLessons">Lessons</p>
+                            </div>
+
+                            <div class="modal-footer">
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
+                                    id="modalDemoLink">
+                                    View Demo <i class="ph ph-arrow-up-right btn-icon"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section reveal">
+            <div class="container">
+                <h2 class="section-title reveal delay-100">My Journey</h2>
+                <div class="timeline stagger">
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-icon"><i class="ph ph-book-open"></i></div>
+                        <div class="timeline-content">
+                            <h3>Computer Science Student</h3>
+                            <span class="timeline-date">Present</span>
+                            <p>Pursuing a degree in Computer Science, deeply focusing on Artificial Intelligence,
+                                algorithms, and advanced software engineering principles. I actively engage in
+                                coursework and projects that bridge theory and practical applications.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-icon"><i class="ph ph-trend-up"></i></div>
+                        <div class="timeline-content">
+                            <h3>Continuous AI Learning</h3>
+                            <span class="timeline-date">Ongoing</span>
+                            <p>Passionate about the ever-evolving field of AI. I continuously study machine learning,
+                                deep neural networks, and prompt engineering, participating in online communities and
+                                building experimental smart applications.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-icon"><i class="ph ph-medal"></i></div>
+                        <div class="timeline-content">
+                            <h3>Full-Stack & Mobile Development</h3>
+                            <span class="timeline-date">Ongoing</span>
+                            <p>Expanding my technical repertoire by crafting robust web and mobile applications using
+                                modern frameworks like React, Node.js, and Flutter. My goal is to synthesize intelligent
+                                AI brains with beautiful, accessible interfaces.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section reveal">
+            <div class="container">
+                <h2 class="section-title reveal delay-100">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info reveal">
+                        <h3>Let's talk about everything!</h3>
+                        <p>Feel free to reach out if you're looking for a developer, have a question, or simply want to
+                            connect.</p>
+                        <div class="contact-details">
+                            <a href="mailto:ismahane20050708@gmail.com" class="contact-item">
+                                <i class="ph ph-envelope-simple contact-icon"></i>
+                                <span>ismahane20050708@gmail.com</span>
+                            </a>
+                            <a href="https://github.com/bs-ismahane" class="contact-item">
+                                <i class="ph ph-github-logo contact-icon"></i>
+                                <span>github.com/bs-ismahane</span>
+                            </a>
+                            <a href="#" class="contact-item">
+                                <i class="ph ph-linkedin-logo contact-icon"></i>
+                                <span>linkedin.com/in/ismahane</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal delay-200" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Send Message <i class="ph ph-paper-plane-right btn-icon"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="year"></span> Ismahane. All rights reserved.</p>
+                <p class="footer-credit">Built with Passion</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
