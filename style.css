@@ -307,6 +307,7 @@ button {
     text-align: center;
     z-index: 10;
     animation: fadeIn 1s ease-out forwards;
+    margin-top: 50px;
 }
 
 @keyframes fadeIn {
@@ -1106,6 +1107,7 @@ button {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
 }
 
+/* Contact info */
 .contact-info h3 {
     font-size: 1.75rem;
     margin-bottom: 1rem;
@@ -1118,6 +1120,7 @@ button {
     margin-bottom: 2rem;
 }
 
+/* Contact details */
 .contact-details {
     display: flex;
     flex-direction: column;
@@ -1125,12 +1128,13 @@ button {
 }
 
 .contact-item {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     gap: 1rem;
     color: var(--text-secondary);
     font-weight: 500;
     transition: color 0.3s ease;
+    flex-wrap: wrap;
 }
 
 .contact-item:hover {
@@ -1147,6 +1151,7 @@ button {
     height: 40px;
 }
 
+/* Form */
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -1195,11 +1200,92 @@ button {
     margin-top: 1rem;
 }
 
-@media (max-width: 868px) {
+/* -------- Tablet -------- */
+@media (max-width: 1024px) {
     .contact-content {
         grid-template-columns: 1fr;
         gap: 3rem;
-        padding: 2rem;
+        padding: 2.5rem;
+    }
+}
+
+/* -------- Mobile -------- */
+@media (max-width: 600px) {
+    .contact-content {
+        padding: 1.5rem;
+        gap: 2rem;
+    }
+
+    .contact-info h3 {
+        font-size: 1.4rem;
+    }
+
+    .contact-info p {
+        font-size: 0.95rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 0.85rem;
+        font-size: 0.95rem;
+    }
+
+    .btn-submit {
+        width: 100%;
+        align-self: stretch;
+    }
+
+    .contact-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Extra small phones */
+@media (max-width: 340px) {
+
+    .contact-content {
+        padding: 1rem;
+        gap: 1.5rem;
+        border-radius: 10px;
+    }
+
+    .contact-info h3 {
+        font-size: 1.2rem;
+    }
+
+    .contact-info p {
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+
+    .contact-details {
+        gap: 1rem;
+    }
+
+    .contact-item {
+        font-size: 0.85rem;
+        gap: 0.6rem;
+    }
+
+    .contact-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 1rem;
+        padding: 0.4rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 0.7rem;
+        font-size: 0.85rem;
+    }
+
+    .btn-submit {
+        width: 100%;
+        font-size: 0.9rem;
+        padding: 0.7rem;
     }
 }
 
